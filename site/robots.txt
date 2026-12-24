@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aawaadd1999-byte.github.io/qabl-ma-teshtry/sitemap.xml

@@ -1,0 +1,60 @@
+:root{
+  --ink:#16181d; --muted:#5b6270; --line:#e3e6ec; --bg:#fbfbfc; --card:#fff;
+  --accent:#0f5c4a; --accent-soft:#e8f2ee;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:"Segoe UI","Noto Naskh Arabic",Tahoma,Arial,sans-serif;
+  font-size:18px; line-height:1.85;
+}
+header.site{
+  display:flex; align-items:center; justify-content:space-between; gap:16px;
+  padding:18px 22px; border-bottom:1px solid var(--line); background:#fff;
+  flex-wrap:wrap; position:sticky; top:0; z-index:5;
+}
+.brand{font-weight:700; font-size:22px; color:var(--ink); text-decoration:none; letter-spacing:0}
+nav a{color:var(--muted); text-decoration:none; margin-inline-start:18px; font-size:16px}
+nav a:hover{color:var(--accent)}
+main{max-width:760px; margin:0 auto; padding:34px 22px 70px}
+.hero{padding:26px 0 10px; border-bottom:1px solid var(--line); margin-bottom:26px}
+.hero h1{font-size:40px; margin:0 0 10px; letter-spacing:-.5px}
+.lead{color:var(--muted); font-size:19px; margin:0 0 24px}
+h1{font-size:32px; line-height:1.35; margin:6px 0 14px; letter-spacing:-.3px}
+h2{font-size:23px; margin:34px 0 10px; line-height:1.4}
+h3{font-size:19px; margin:24px 0 8px}
+p{margin:0 0 16px}
+ul{margin:0 0 18px; padding-inline-start:22px}
+li{margin-bottom:8px}
+blockquote{
+  margin:22px 0; padding:12px 18px; border-inline-start:4px solid var(--accent);
+  background:var(--accent-soft); border-radius:4px; color:#1f3a33;
+}
+a{color:var(--accent)}
+.kicker{display:inline-block; font-size:13px; font-weight:700; color:var(--accent);
+  background:var(--accent-soft); padding:3px 10px; border-radius:99px; margin:0 0 10px}
+.meta{color:var(--muted); font-size:14px; margin:0 0 26px}
+article{padding-bottom:10px}
+article p,article li{font-size:18px}
+.back{margin-top:40px; border-top:1px solid var(--line); padding-top:18px}
+.cards{list-style:none; padding:0; margin:0; display:grid; gap:14px}
+.cards li a{
+  display:block; background:var(--card); border:1px solid var(--line); border-radius:12px;
+  padding:20px 22px; text-decoration:none; color:var(--ink); transition:border-color .15s, transform .15s;
+}
+.cards li a:hover{border-color:var(--accent); transform:translateY(-1px)}
+.cards h2{font-size:20px; margin:0 0 6px; color:var(--ink)}
+.cards p{color:var(--muted); font-size:16px; margin:0; line-height:1.7}
+footer.site{
+  border-top:1px solid var(--line); background:#fff; color:var(--muted);
+  padding:26px 22px 40px; font-size:14px; text-align:center;
+}
+footer.site p{margin:0 0 8px}
+.disclosure{font-size:13px; color:#7a8291}
+@media (max-width:560px){
+  body{font-size:17px}
+  .hero h1{font-size:32px}
+  h1{font-size:26px}
+  main{padding:24px 16px 60px}
+}
