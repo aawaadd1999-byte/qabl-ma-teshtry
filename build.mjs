@@ -4,7 +4,7 @@ import { join, basename } from 'node:path';
 const SITE = 'قبل ما تشتري';
 const TAGLINE = 'دليل شراء عربي واضح، قبل ما تدفع جنيه';
 const SRC = new URL('.', import.meta.url).pathname;
-const OUT = join(SRC, 'site');
+const OUT = join(SRC, 'docs');
 
 // --- tiny markdown ---
 function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
