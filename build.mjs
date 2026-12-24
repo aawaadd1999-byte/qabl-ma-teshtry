@@ -85,14 +85,14 @@ for(const f of readdirSync(join(SRC,'posts')).filter(f=>f.endsWith('.md')).sort(
 posts.sort((a,b)=> (b.date||'').localeCompare(a.date||''));
 
 for(const p of posts){
-  const html = head(p.title+' — '+SITE, p.desc||'', 1) + `
+  const html = head(p.title+' — '+SITE, p.desc||'', 0) + `
 <article>
   <p class="kicker">${esc(p.kicker||'دليل شراء')}</p>
   <h1>${esc(p.title)}</h1>
   <p class="meta">${esc(p.date_human||p.date||'')} · ${esc(p.read||'6 دقائق قراءة')}</p>
   ${p.html}
-  <p class="back"><a href="../index.html">→ كل الأدلة</a></p>
-</article>` + foot(1);
+  <p class="back"><a href="index.html">→ كل الأدلة</a></p>
+</article>` + foot(0);
   writeFileSync(join(OUT, p.slug+'.html'), html);
 }
 
